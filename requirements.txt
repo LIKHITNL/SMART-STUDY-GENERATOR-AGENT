@@ -1,0 +1,46 @@
+# ============================================================
+#  Smart Study Generator Agent — Python Dependencies
+# ============================================================
+
+# --- Web Framework ---
+flask
+flask-cors
+python-dotenv
+werkzeug
+
+# --- IBM Watsonx.ai SDK ---
+ibm-watsonx-ai
+ibm-cloud-sdk-core
+
+# --- LangChain (Langflow-compatible orchestration) ---
+langchain
+langchain-community
+langchain-ibm
+
+# --- Document & Multimodal Processing ---
+pypdf2
+python-docx
+pillow
+pytesseract
+pdfplumber
+
+# --- Audio / Voice Processing ---
+openai-whisper
+soundfile
+# --- Data & Utilities ---
+numpy
+pandas
+requests
+pyyaml
+tiktoken
+
+# --- Vector Store (local, no external DB needed) ---
+faiss-cpu
+sentence-transformers
+
+# --- Visualization ---
+matplotlib
+networkx
+
+# --- Async & Streaming ---
+gevent
